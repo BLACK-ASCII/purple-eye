@@ -5,7 +5,9 @@ A mesmerizing purple eye brought to life through Python ASCII animation.
 
 🎬 Preview
 
-![Purple Eye ASCII Animation](purple-eye.gif)
+<p align="center">
+  <img src="purple-eye.gif" width="400">
+</p>
 
 ✨ Features
 
