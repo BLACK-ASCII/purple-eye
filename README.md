@@ -19,7 +19,7 @@ Make sure Python is installed.
 
 ```bash
 python PURPLE-EYE.py
-
+```
 📦 Source Code
 
 Download or clone this repository to explore and run the project.
