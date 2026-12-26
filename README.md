@@ -13,10 +13,11 @@ A mesmerizing purple eye brought to life through Python ASCII animation.
 - Detailed ASCII visuals
 - Python-powered animation
 
-🚀 How to Run
+## 🚀 How to Run
 
 Make sure Python is installed.
 
+```bash
 python PURPLE-EYE.py
 
 📦 Source Code
